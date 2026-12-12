@@ -4,329 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hasib Hasnat</title>
-<meta name="claude:search" content="A personal academic homepage for a researcher working on machine learning for chip design and hardware for machine learning. Visitors read a short bio, research projects with key results, a publication list, experience and contact links. Dark plum page with a large name, an illustration of a circuit timing graph and an MRAM cell, and rose accents. Also called a researcher profile or academic portfolio site.">
-<meta name="description" content="Hasib Hasnat: machine learning for chip design and chip design for machine learning. Research, publications and CV.">
+<meta name="claude:search" content="A simple personal academic homepage in a clean single-column layout. Visitors read a short bio, research interests, news, education, experience and a numbered publication list, with links to email, Google Scholar, LinkedIn and a CV. White page with plain text, a round profile picture and blue links. Also called a researcher profile or academic portfolio site.">
+<meta name="description" content="Hasib Hasnat: machine learning for chip design and chip design for machine learning. Publications, news and CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#1a0f1f;--panel:#24152b;--ink:#f7f1f8;--mute:#c9b8d4;--dusk:#8f7aa8;--rose:#ff8fa3;--line:rgba(143,122,168,.32)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#1f1f1f,#e8e8e8);--mute:light-dark(#5f6368,#a8a8a8);--line:light-dark(#e3e3e3,#2e2e2e);--link:light-dark(#1658b8,#7fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:var(--rose);text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:4px}
-h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.05;margin:0}
-h2{font-weight:300;font-size:clamp(30px,4vw,42px);margin-bottom:22px}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.scroll{overflow-x:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-weight:300;overflow-x:clip}
+b,strong{font-weight:500}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:3px}
+main{max-width:800px;margin:0 auto;padding:0 max(20px,4vw) 40px}
+h2{font-weight:400;font-size:24px;margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-nav{display:flex;gap:22px;align-items:center;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);white-space:nowrap}
-nav b{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:18px;margin-right:auto;color:var(--ink)}
-nav>*{flex:none}
-nav a{color:var(--mute);text-decoration:none;font-size:15px;padding-block:10px}
-nav a:hover{color:var(--ink)}
+nav{max-width:800px;margin:0 auto;padding:18px max(20px,4vw);display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav .me{margin-right:auto;color:var(--ink);font-weight:400}
+nav a{font-weight:400}
 </style>
-<nav class="scroll" aria-label="Sections">
-  <b>Hasib Hasnat</b>
-  <a href="#research">Research</a>
-  <a href="#publications">Publications</a>
-  <a href="#experience">Experience</a>
-  <a href="#contact">Contact</a>
+<nav aria-label="Main">
+  <a class="me" href="#"><b>Hasib</b> Hasnat</a>
+  <a href="#news">news</a>
+  <a href="#publications">publications</a>
   <a href="cv.pdf">CV</a>
 </nav>
 
-<style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-weight:300;font-size:clamp(46px,7vw,82px);letter-spacing:-.01em}
-.hero .lede{font-size:clamp(19px,2vw,23px);line-height:1.4;margin:22px 0 14px;max-width:30ch}
-.hero .meta{color:var(--mute);margin:0 0 26px;max-width:46ch}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:15px;background:var(--panel)}
-.links a:hover{border-color:var(--rose)}
-.links a.main{background:var(--rose);border-color:var(--rose);color:#1a0f1f;font-weight:600}
-.hero svg{width:100%;height:auto;display:block}
-@media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
-</style>
-<header class="band">
-  <div class="wrap hero">
-    <div>
-      <h1>Hasib Hasnat</h1>
-      <p class="lede">I work on machine learning for chip design, and on chip design for machine learning.</p>
-      <p class="meta">B.Sc. in Electronics and Telecommunication Engineering, Chittagong University of Engineering and Technology (CUET), 2025. Applying for Ph.D. programs in electrical and computer engineering for Fall 2027.</p>
-      <div class="links">
-        <a class="main" href="mailto:hsbhsnt@gmail.com">hsbhsnt@gmail.com</a>
-        <a href="https://scholar.google.com/citations?user=9ttFS3wAAAAJ">Google Scholar</a>
-        <a href="https://www.linkedin.com/in/hasib-hasnat-51a6471ba">LinkedIn</a>
-        <a href="cv.pdf">CV (PDF)</a>
-      </div>
-    </div>
-
-    <svg viewBox="0 0 640 430" role="img" aria-labelledby="art-t">
-      <title id="art-t">A circuit timing graph with its critical path highlighted, beside a layered MRAM cell</title>
-      <defs>
-        <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8f7aa8" opacity=".28"/></pattern>
-        <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c1a35"/><stop offset="1" stop-color="#1f1226"/></linearGradient>
-        <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient>
-      </defs>
-
-      <!-- chip die with timing graph -->
-      <ellipse cx="185" cy="392" rx="150" ry="12" fill="#000" opacity=".35"/>
-      <rect x="22" y="48" width="326" height="332" rx="18" fill="url(#die)" stroke="#8f7aa8" stroke-opacity=".45"/>
-      <rect x="22" y="48" width="326" height="332" rx="18" fill="url(#dots)"/>
-      <path d="M40 50h290" stroke="#fff" stroke-opacity=".12"/>
-      <text x="40" y="78" fill="#8f7aa8" font-size="15" font-family="Inter,sans-serif">timing graph</text>
-
-      <g fill="none" stroke="#8f7aa8" stroke-opacity=".55" stroke-width="1.6">
-        <path d="M87 110C120 110 115 140 133 140"/>
-        <path d="M87 190C120 190 115 140 133 140"/>
-        <path d="M87 270C120 270 115 230 133 230"/>
-        <path d="M87 270C120 270 115 315 133 315"/>
-        <path d="M87 340C120 340 115 315 133 315"/>
-        <path d="M167 140C200 140 195 105 213 105"/>
-        <path d="M167 140C200 140 195 200 213 200"/>
-        <path d="M167 230C200 230 195 290 213 290"/>
-        <path d="M167 315C200 315 195 290 213 290"/>
-        <path d="M247 105C275 105 268 160 283 160"/>
-        <path d="M247 200C275 200 268 160 283 160"/>
-        <path d="M247 290C275 290 268 255 283 255"/>
-      </g>
-      <g fill="none" stroke="#ff8fa3" stroke-linecap="round">
-        <path d="M87 190C120 190 115 230 133 230M167 230C200 230 195 200 213 200M247 200C275 200 268 255 283 255M317 255H340" stroke-width="9" stroke-opacity=".16"/>
-        <path d="M87 190C120 190 115 230 133 230M167 230C200 230 195 200 213 200M247 200C275 200 268 255 283 255M317 255H340" stroke-width="2.6"/>
-      </g>
-
-      <g fill="#2f1e3a" stroke="#8f7aa8" stroke-width="1.4">
-        <rect x="53" y="99" width="34" height="22" rx="6"/>
-        <rect x="53" y="259" width="34" height="22" rx="6"/>
-        <rect x="53" y="329" width="34" height="22" rx="6"/>
-        <rect x="133" y="129" width="34" height="22" rx="6"/>
-        <rect x="133" y="304" width="34" height="22" rx="6"/>
-        <rect x="213" y="94" width="34" height="22" rx="6"/>
-        <rect x="213" y="279" width="34" height="22" rx="6"/>
-        <rect x="283" y="149" width="34" height="22" rx="6"/>
-      </g>
-      <g fill="#4a2335" stroke="#ff8fa3" stroke-width="1.6">
-        <rect x="53" y="179" width="34" height="22" rx="6"/>
-        <rect x="133" y="219" width="34" height="22" rx="6"/>
-        <rect x="213" y="189" width="34" height="22" rx="6"/>
-        <rect x="283" y="244" width="34" height="22" rx="6"/>
-      </g>
-      <rect x="340" y="249" width="12" height="12" rx="2" fill="#ff8fa3"/>
-      <text x="160" y="270" fill="#ff8fa3" font-size="15" font-family="Inter,sans-serif">critical path</text>
-      <text x="185" y="418" fill="#c9b8d4" font-size="15" text-anchor="middle" font-family="Inter,sans-serif">ML for chip design</text>
-
-      <!-- MRAM cell (ECC-pMTJ stack), drawn bottom-up -->
-      <ellipse cx="420" cy="300" rx="62" ry="13" fill="#000" opacity=".35"/>
-      <g>
-        <path d="M375 258v30a45 11 0 0 0 90 0v-30z" fill="#6c5c74"/><ellipse cx="420" cy="258" rx="45" ry="11" fill="#8d7c95"/>
-        <path d="M375 218v40a45 11 0 0 0 90 0v-40z" fill="#4f3f72"/><ellipse cx="420" cy="218" rx="45" ry="11" fill="#6a5891"/>
-        <path d="M375 206v12a45 11 0 0 0 90 0v-12z" fill="#e9dcef"/><ellipse cx="420" cy="206" rx="45" ry="11" fill="#fbf4fd"/>
-        <path d="M375 172v34a45 11 0 0 0 90 0v-34z" fill="#9a6fb4"/><ellipse cx="420" cy="172" rx="45" ry="11" fill="#b58dcc"/>
-        <path d="M375 164v8a45 11 0 0 0 90 0v-8z" fill="#d9c7e3"/><ellipse cx="420" cy="164" rx="45" ry="11" fill="#eadcf1"/>
-        <path d="M375 128v36a45 11 0 0 0 90 0v-36z" fill="#d0607e"/><ellipse cx="420" cy="128" rx="45" ry="11" fill="#ff8fa3"/>
-        <path d="M375 100v28a45 11 0 0 0 90 0v-28z" fill="#6c5c74"/><ellipse cx="420" cy="100" rx="45" ry="11" fill="#a796ae"/>
-        <path d="M375 100v188a45 11 0 0 0 90 0v-188z" fill="url(#side)"/>
-      </g>
-      <g fill="none" stroke="#c9b8d4" stroke-opacity=".6">
-        <path d="M468 146L490 118h6"/><path d="M468 189L490 166h6"/><path d="M468 212L490 214h6"/><path d="M468 238L490 262h6"/>
-      </g>
-      <g fill="#f7f1f8" font-size="15" font-family="Inter,sans-serif">
-        <text x="500" y="123">Hard layer</text>
-        <text x="500" y="171">Soft layer</text>
-        <text x="500" y="219">MgO barrier</text>
-        <text x="500" y="267">Reference layer</text>
-      </g>
-      <text x="375" y="72" fill="#8f7aa8" font-size="15" font-family="Inter,sans-serif">ECC-pMTJ (MRAM cell)</text>
-      <text x="420" y="418" fill="#c9b8d4" font-size="15" text-anchor="middle" font-family="Inter,sans-serif">chip design for ML</text>
-    </svg>
-  </div>
-</header>
+<main>
 
 <style>
-.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);border-top:1px solid var(--line)}
-.about p{margin:0 0 14px;max-width:66ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.tags li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--ink);background:var(--panel)}
-.about h3{font-weight:500;font-size:18px;margin-bottom:14px;color:var(--mute)}
-@media (max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:32px;align-items:start;margin-top:24px}
+.intro h1{font-weight:300;font-size:clamp(38px,6vw,48px);line-height:1.05;margin:0 0 6px}
+.intro h1 b{font-weight:700}
+.sub{color:var(--mute);margin:0 0 18px}
+.intro p{margin:0 0 12px}
+.pic{width:170px;height:170px;border-radius:50%;overflow:hidden;background:light-dark(#e9eef6,#232a35);display:grid;place-items:center}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic span{font-size:52px;font-weight:300;color:var(--link)}
+.contact{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px}
+.contact a{font-weight:400}
+@media (max-width:600px){.intro{grid-template-columns:minmax(0,1fr)}.pic{width:120px;height:120px;order:-1}.pic span{font-size:38px}}
 </style>
-<section class="band" id="about">
-  <div class="wrap about">
-    <div>
-      <h2>About</h2>
-      <p>I graduated from CUET in 2025 with a B.Sc. in Electronics and Telecommunication Engineering. My undergraduate thesis used explainable AI to look inside speech emotion recognition models.</p>
-      <p>After graduation I trained as an EDA engineer at Ulkasemi, a semiconductor design company in Bangladesh, where I learned custom layout, circuit simulation and the RTL-to-GDS flow. Since May 2026 I have been working on two research projects: checking whether pre-routing timing GNNs actually find the right critical paths, and building a compact model for an exchange-coupled composite MRAM device.</p>
-      <p>I am applying for Ph.D. programs in electrical and computer engineering for Fall 2027.</p>
-    </div>
-    <div>
-      <h3>Research interests</h3>
-      <ul class="tags">
-        <li>ML for EDA</li><li>Static timing analysis</li><li>Emerging non-volatile memory</li><li>In-memory computing</li><li>Explainable AI</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<style>
-#research{background:var(--panel)}
-.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:28px;border-top:1px solid var(--line)}
-.proj:first-of-type{border-top:0;padding-top:0}
-.proj h3{font-weight:500;font-size:clamp(21px,2.3vw,26px);margin-bottom:10px}
-.proj .status{color:var(--mute);font-size:15px;margin:0 0 14px}
-.proj p{margin:0 0 12px;max-width:62ch}
-.proj ul{margin:0;padding-left:20px}
-.proj li{margin-bottom:6px}
-.figs{display:flex;flex-wrap:wrap;gap:22px 34px;margin-bottom:22px}
-.figs div{flex:1 1 140px}
-.figs b{display:block;font-family:"Inter Tight",sans-serif;font-weight:300;font-size:clamp(34px,4.4vw,48px);line-height:1;color:var(--rose)}
-.figs span{font-size:14.5px;color:var(--mute)}
-.bars{display:grid;gap:10px}
-.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:15px}
-.bar i{display:block;height:14px;border-radius:7px;background:var(--rose)}
-.bar.base i{background:var(--dusk)}
-.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
-.note{font-size:14px;color:var(--mute);margin-top:10px}
-@media (max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="research">
-  <div class="wrap">
-    <h2>Research</h2>
-
-    <article class="proj">
-      <div>
-        <h3>Accurate arrival times, different paths</h3>
-        <p class="status">Machine learning for EDA · under review at ISQED 2027 · <a href="https://doi.org/10.20944/preprints202612.0515.v2">preprint</a></p>
-        <p>Pre-routing timing GNNs are judged by how well they predict arrival times at each pin. I wanted to know whether those predictions also lead designers to the right critical paths, the ones that actually get fixed.</p>
-        <ul>
-          <li>Built the first path-level benchmark for the public TimingPredict dataset, made consistent with its per-pin timing labels.</li>
-          <li>Designed a unateness-aware backtracking rule that recovers 95.5% of STA's critical paths from exact timing, which separates extraction error from model error.</li>
-        </ul>
-      </div>
-      <div>
-        <div class="figs">
-          <div><b>55,977</b><span>OpenSTA critical paths</span></div>
-          <div><b>21</b><span>SKY130 designs</span></div>
-        </div>
-        <div class="bars" aria-label="Share of true critical paths recovered">
-          <div class="bar"><span>TimingGCN</span><i style="width:40.7%"></i><em>40.7%</em></div>
-          <div class="bar base"><span>Pre-routing STA</span><i style="width:49.9%"></i><em>49.9%</em></div>
-          <div class="bar"><span>PreRoutGNN</span><i style="width:55.8%"></i><em>55.8%</em></div>
-        </div>
-        <p class="note">Share of true critical paths recovered on 21,958 held-out endpoints. Good per-pin accuracy does not guarantee correct paths.</p>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>A compact model for an ECC-pMTJ MRAM cell</h3>
-        <p class="status">Emerging memory and in-memory computing · under review at IEEE Transactions on Electron Devices · <a href="https://doi.org/10.20944/preprints202612.0586.v1">preprint</a></p>
-        <p>An exchange-coupled composite free layer splits the storage layer into a soft part that switches easily and a hard part that holds the bit, so the cell can be written with less current without losing retention. There was no compact model designers could use to simulate it.</p>
-        <ul>
-          <li>Co-developed a closed-form compact model from the coupled Landau–Lifshitz–Gilbert equations of the two free layers.</li>
-          <li>Implemented it in Verilog-A, simulated it in Cadence Virtuoso (GPDK 90&nbsp;nm), and carried the bit-cell parameters into NeuroSim+ for array-level training.</li>
-        </ul>
-      </div>
-      <div>
-        <div class="figs">
-          <div><b>21.9%</b><span>less write current at equal retention</span></div>
-          <div><b>23.2%</b><span>lower array energy in MNIST training, at comparable accuracy</span></div>
-        </div>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>Explainable AI for speech emotion recognition</h3>
-        <p class="status">Undergraduate thesis · supervised by Khadija Akter</p>
-        <p>I applied LIME and Integrated Gradients to deep speech emotion recognition models to show which features drive each prediction, and published the results as a first-author paper at NCIM 2025.</p>
-      </div>
-      <div>
-        <p>I also built a knowledge-distillation framework that uses the teacher's feature attributions as the distillation signal, so the student learns why the teacher decides and not only what it predicts. That manuscript is in preparation.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<style>
-.pubs{list-style:none;padding:0;margin:0;display:grid;gap:18px;max-width:900px}
-.pubs li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px}
-.pubs .k{font-family:"Inter Tight",sans-serif;font-weight:500;color:var(--rose)}
-.pubs .t{display:block;font-weight:600;color:var(--ink)}
-.pubs a.t{text-decoration:none}
-.pubs a.t:hover{text-decoration:underline}
-.pubs .v{color:var(--mute);font-size:15px}
-.pubs strong{color:var(--ink)}
-</style>
-<section class="band" id="publications">
-  <div class="wrap">
-    <h2>Publications</h2>
-    <ol class="pubs">
-      <li><span class="k">C.1</span><div><a class="t" href="https://doi.org/10.1109/NCIM65934.2025.11160160">Enhancing speech emotion recognition with explainable AI and feature importance analysis</a><span class="v"><strong>H. Hasnat</strong>, K. Akter, N. Tabassum. 2nd International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM), 2025.</span></div></li>
-      <li><span class="k">C.2</span><div><span class="t">Cyberbullying detection in Bengali: A transformer-based explainable AI approach</span><span class="v">M. M. Arif, A. Islam, <strong>H. Hasnat</strong>, et al. 3rd International Conference on Big Data, IoT and Machine Learning (BIM), 2025. Presented; publication forthcoming.</span></div></li>
-      <li><span class="k">C.3</span><div><a class="t" href="https://www.researchgate.net/profile/Md-Arif-34/publication/404605578_Bangla_Visual_Question_Answering_Using_Gated_Cross-Attention_and_Reinforcement-Optimized_Fusion/links/69fef6272e263f2f0773eaad/Bangla-Visual-Question-Answering-Using-Gated-Cross-Attention-and-Reinforcement-Optimized-Fusion.pdf">Bangla visual question answering using gated cross-attention and reinforcement-optimized fusion</a><span class="v">M. F. Islam, M. M. Rahman, M. I. Nayen, M. M. Arif, <strong>H. Hasnat</strong>, et al. 28th International Conference on Computer and Information Technology (ICCIT), 2025, pp. 1034–1039.</span></div></li>
-      <li><span class="k">C.4</span><div><a class="t" href="https://doi.org/10.20944/preprints202612.0515.v2">Accurate arrival times, different paths: Evaluating critical-path recovery from pre-routing timing GNNs</a><span class="v"><strong>H. Hasnat</strong>, M. F. Islam, M. I. Nayen, A. Istiaque. Under review at ISQED 2027. Preprint, 2026.</span></div></li>
-      <li><span class="k">P.1</span><div><a class="t" href="https://doi.org/10.20944/preprints202612.0586.v1">A physics-based compact model of the single-barrier ECC-pMTJ for energy-efficient in-memory computing</a><span class="v">M. F. Islam, <strong>H. Hasnat</strong>, A. Istiaque. Under review at IEEE Transactions on Electron Devices. Preprint, 2026.</span></div></li>
-    </ol>
-  </div>
-</section>
-
-<style>
-#experience{background:var(--panel)}
-.exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.exp h3{font-weight:500;font-size:18px;color:var(--mute);margin-bottom:16px}
-.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px;padding-block:14px;border-top:1px solid var(--line)}
-.row time{color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
-.row b{display:block}
-.row span{color:var(--mute);font-size:15px}
-@media (max-width:820px){.exp{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:440px){.row{grid-template-columns:minmax(0,1fr);gap:2px}}
-</style>
-<section class="band" id="experience">
-  <div class="wrap">
-    <h2>Experience and education</h2>
-    <div class="exp">
-      <div>
-        <h3>Experience</h3>
-        <div class="row"><time>Jan – May 2026</time><div><b>Trainee EDA Engineer, Ulkasemi</b><span>Dhaka. Transistor-level simulation with HSPICE, custom layout in Cadence Virtuoso, automation with SKILL, Tcl and Python, and the RTL-to-GDS flow with the physical design team.</span></div></div>
-        <div class="row"><time>Oct – Dec 2025</time><div><b>Software Engineer Intern, Tulip Tech Ltd.</b><span>Dhaka. Technical support and backend JavaScript (Node.js).</span></div></div>
-        <div class="row"><time>Apr 2023</time><div><b>Academic intern, New Vision IT</b><span>Chattogram. Built a delivery web app in Laravel with a team of CUET students.</span></div></div>
-      </div>
-      <div>
-        <h3>Education</h3>
-        <div class="row"><time>2020 – 2025</time><div><b>B.Sc. in Electronics and Telecommunication Engineering</b><span><a href="https://www.cuet.ac.bd">Chittagong University of Engineering and Technology</a>, Chattogram, Bangladesh</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-footer{border-top:1px solid var(--line)}
-.contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
-.contact p{margin:0;color:var(--mute);max-width:52ch}
-.small{font-size:14px;color:var(--mute);margin-top:28px}
-@media (max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
-</style>
-<footer class="band" id="contact">
-  <div class="wrap">
+<section class="intro" id="about">
+  <div>
+    <h1><b>Hasib</b> Hasnat</h1>
+    <p class="sub">B.Sc. in Electronics and Telecommunication Engineering, CUET · Applying for Ph.D. programs in ECE, Fall 2027</p>
+    <p>I am interested in machine learning for chip design, and in chip design for machine learning. I graduated from <a href="https://www.cuet.ac.bd">Chittagong University of Engineering and Technology</a> in 2025, where my undergraduate thesis used explainable AI to look inside speech emotion recognition models.</p>
+    <p>After graduation I trained as an EDA engineer at Ulkasemi, a semiconductor design company in Bangladesh. Since May 2026 I have worked on two research projects: checking whether pre-routing timing GNNs find the right critical paths, and building a compact model for an exchange-coupled composite MRAM device.</p>
+    <p><b>Research interests:</b> ML for EDA, static timing analysis, emerging non-volatile memory, in-memory computing, explainable AI.</p>
     <div class="contact">
-      <div>
-        <h2>Contact</h2>
-        <p>The best way to reach me is by email at <a href="mailto:hsbhsnt@gmail.com">hsbhsnt@gmail.com</a>. I am happy to talk about research or Ph.D. opportunities.</p>
-      </div>
-      <div class="links">
-        <a href="https://scholar.google.com/citations?user=9ttFS3wAAAAJ">Google Scholar</a>
-        <a href="https://www.linkedin.com/in/hasib-hasnat-51a6471ba">LinkedIn</a>
-        <a href="cv.pdf">CV (PDF)</a>
-      </div>
+      <a href="mailto:hsbhsnt@gmail.com">hsbhsnt@gmail.com</a>
+      <a href="https://scholar.google.com/citations?user=9ttFS3wAAAAJ">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/hasib-hasnat-51a6471ba">LinkedIn</a>
+      <a href="cv.pdf">CV</a>
     </div>
-    <p class="small">Last updated December 2026.</p>
+  </div>
+  <div class="pic"><img src="photo.jpg" alt="Hasib Hasnat" onerror="this.remove()"><span aria-hidden="true">HH</span></div>
+</section>
+
+<style>
+.list{list-style:none;padding:0;margin:0}
+.list li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:6px 0}
+.list time{color:var(--mute);font-variant-numeric:tabular-nums}
+@media (max-width:480px){.list li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<h2 id="news">News</h2>
+<ul class="list">
+  <li><time>Dec 2026</time><span>Both papers are now on Preprints.org: the <a href="https://doi.org/10.20944/preprints202612.0515.v2">timing GNN study</a> and the <a href="https://doi.org/10.20944/preprints202612.0586.v1">ECC-pMTJ compact model</a>. The MRAM paper is under review at <b>IEEE Transactions on Electron Devices</b>.</span></li>
+  <li><time>Oct 2026</time><span>Submitted our critical-path recovery paper to <b>ISQED 2027</b>.</span></li>
+  <li><time>May 2026</time><span>Left Ulkasemi to work on research full time.</span></li>
+  <li><time>Jan 2026</time><span>Joined <b>Ulkasemi</b> as a trainee EDA engineer.</span></li>
+  <li><time>2025</time><span>Graduated from CUET. First-author paper published at <b>NCIM 2025</b>.</span></li>
+</ul>
+
+<style>
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:8px 0}
+.entry .when{color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+.entry i{grid-column:1/-1;color:var(--mute)}
+.entry ul{grid-column:1/-1;margin:2px 0 0;padding-left:20px}
+@media (max-width:480px){.entry{grid-template-columns:minmax(0,1fr)}.entry .when{text-align:left}}
+</style>
+<h2 id="education">Education</h2>
+<div class="entry">
+  <b><a href="https://www.cuet.ac.bd">Chittagong University of Engineering and Technology (CUET)</a></b><span class="when">2020 – 2025</span>
+  <i>B.Sc. in Electronics and Telecommunication Engineering · Thesis: explainable AI for speech emotion recognition (supervised by Khadija Akter)</i>
+</div>
+
+<h2 id="experience">Experience</h2>
+<div class="entry">
+  <b>Ulkasemi, Dhaka</b><span class="when">Jan – May 2026</span>
+  <i>Trainee EDA Engineer</i>
+  <ul><li>Trained in transistor-level simulation with HSPICE, custom layout in Cadence Virtuoso, and automation with SKILL, Tcl and Python; learned the RTL-to-GDS flow alongside the physical design team.</li></ul>
+</div>
+<div class="entry">
+  <b>Independent research, with A. Istiaque (CUET)</b><span class="when">May 2026 – present</span>
+  <i>Machine learning for EDA; emerging memory and in-memory computing</i>
+  <ul><li>Built a 55,977-path OpenSTA benchmark on 21 SKY130 designs and showed that accurate per-pin timing GNNs still miss many true critical paths.</li><li>Co-developed a Verilog-A compact model of an ECC-pMTJ, validated in Cadence Virtuoso (GPDK 90&nbsp;nm) and evaluated in NeuroSim+.</li></ul>
+</div>
+<div class="entry">
+  <b>Tulip Tech Ltd., Dhaka</b><span class="when">Oct – Dec 2025</span>
+  <i>Software Engineer Intern</i>
+</div>
+
+<style>
+.pubs{padding-left:24px;margin:0}
+.pubs li{padding:7px 0 7px 4px}
+.pubs .t{display:block;font-weight:400}
+.pubs .a,.pubs .v{display:block}
+.pubs .v{color:var(--mute);font-style:italic}
+.pubs .l a{font-size:14px;border:1px solid var(--line);border-radius:4px;padding:1px 8px;margin-right:6px;display:inline-block;margin-top:4px}
+</style>
+<h2 id="publications">Selected publications</h2>
+<ol class="pubs">
+  <li><span class="t">Accurate arrival times, different paths: Evaluating critical-path recovery from pre-routing timing GNNs</span><span class="a"><strong>H. Hasnat</strong>, M. F. Islam, M. I. Nayen, A. Istiaque</span><span class="v">Under review at ISQED 2027</span><span class="l"><a href="https://doi.org/10.20944/preprints202612.0515.v2">Preprint</a></span></li>
+  <li><span class="t">A physics-based compact model of the single-barrier ECC-pMTJ for energy-efficient in-memory computing</span><span class="a">M. F. Islam, <strong>H. Hasnat</strong>, A. Istiaque</span><span class="v">Under review at IEEE Transactions on Electron Devices</span><span class="l"><a href="https://doi.org/10.20944/preprints202612.0586.v1">Preprint</a></span></li>
+  <li><span class="t">Enhancing speech emotion recognition with explainable AI and feature importance analysis</span><span class="a"><strong>H. Hasnat</strong>, K. Akter, N. Tabassum</span><span class="v">NCIM 2025</span><span class="l"><a href="https://doi.org/10.1109/NCIM65934.2025.11160160">DOI</a></span></li>
+  <li><span class="t">Bangla visual question answering using gated cross-attention and reinforcement-optimized fusion</span><span class="a">M. F. Islam, M. M. Rahman, M. I. Nayen, M. M. Arif, <strong>H. Hasnat</strong>, et al.</span><span class="v">ICCIT 2025</span><span class="l"><a href="https://www.researchgate.net/profile/Md-Arif-34/publication/404605578_Bangla_Visual_Question_Answering_Using_Gated_Cross-Attention_and_Reinforcement-Optimized_Fusion/links/69fef6272e263f2f0773eaad/Bangla-Visual-Question-Answering-Using-Gated-Cross-Attention-and-Reinforcement-Optimized-Fusion.pdf">PDF</a></span></li>
+  <li><span class="t">Cyberbullying detection in Bengali: A transformer-based explainable AI approach</span><span class="a">M. M. Arif, A. Islam, <strong>H. Hasnat</strong>, et al.</span><span class="v">BIM 2025 (presented; publication forthcoming)</span></li>
+</ol>
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);margin-top:24px}
+footer div{max-width:800px;margin:0 auto;padding:22px max(20px,4vw);display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:15px}
+footer span{margin-left:auto}
+</style>
+<footer>
+  <div>
+    <a href="mailto:hsbhsnt@gmail.com">Email</a>
+    <a href="https://scholar.google.com/citations?user=9ttFS3wAAAAJ">Google Scholar</a>
+    <a href="https://www.linkedin.com/in/hasib-hasnat-51a6471ba">LinkedIn</a>
+    <a href="cv.pdf">CV</a>
+    <span>© 2026 Hasib Hasnat</span>
   </div>
 </footer>
 
